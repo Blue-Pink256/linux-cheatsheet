@@ -1,0 +1,39 @@
+# 個人メモと検証用の作業場所
+private/
+scratch/
+
+# 環境変数・秘密鍵・認証情報
+.env
+.env.*
+.ssh/
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+*.keytab
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+id_lab
+
+# ログ・パケットキャプチャ・ダンプ
+*.log
+*.log.*
+*.pcap
+*.pcap.*
+*.pcapng
+*.pcapng.*
+*.cap
+*.dump
+
+# エディタ・OSのローカルファイル
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
